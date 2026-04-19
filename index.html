@@ -26,51 +26,139 @@
 
     <main class="desktop">
         <div class="desktop-icons">
-            <div class="icon-group">
+            <div class="icon-group" ondblclick="openWindow('portfolio')">
                 <div class="folder-icon"></div>
-                <span class="icon-label"></span>
+                <span class="icon-label">Portfolio</span>
             </div>
-            <div class="icon-group">
+
+            <div class="icon-group" ondblclick="openWindow('readme')">
                 <div class="folder-icon"></div>
-                <span class="icon-label"></span>
+                <span class="icon-label">Read Me</span>
             </div>
-            <div class="icon-group">
+
+            <div class="icon-group" ondblclick="openWindow('projects')">
                 <div class="folder-icon"></div>
-                <span class="icon-label"></span>
+                <span class="icon-label">Projects</span>
             </div>
-            <div class="icon-group">
+
+            <div class="icon-group" ondblclick="openWindow('photos')">
                 <div class="folder-icon"></div>
-                <span class="icon-label"></span>
+                <span class="icon-label">Photos</span>
             </div>
-            <div class="icon-group">
+
+            <div class="icon-group" ondblclick="openWindow('secret')">
                 <div class="folder-icon"></div>
-                <span class="icon-label"></span>
+                <span class="icon-label">Do not Open</span>
             </div>
         </div>
 
-        <div class="trash-container">
+        <div class="trash-container" ondblclick="openWindow('trash')">
             <div class="trash-icon"></div>
             <span class="icon-label">Trash</span>
         </div>
     </main>
 
+    <div id="windows-layer">
+        
+        <div id="window-portfolio" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('portfolio')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Portfolio</div>
+            </div>
+            <div class="window-content">
+                <h2>Jhonny Carlos</h2>
+                <p>Estudante de Análise e Desenvolvimento de Sistemas.</p>
+            </div>
+        </div>
+
+        <div id="window-readme" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('readme')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Read Me</div>
+            </div>
+            <div class="window-content">
+                <p>Este site é um simulador de macOS feito para apresentar meus projetos.</p>
+            </div>
+        </div>
+
+        <div id="window-projects" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('projects')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Projects</div>
+            </div>
+            <div class="window-content">
+                <p>Aqui você verá meus projetos de HTML, CSS, JS e Python.</p>
+            </div>
+        </div>
+
+        <div id="window-photos" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('photos')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Photos</div>
+            </div>
+            <div class="window-content">
+                <p>Galeria de imagens em breve.</p>
+            </div>
+        </div>
+
+        <div id="window-secret" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('secret')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Do not Open</div>
+            </div>
+            <div class="window-content">
+                <p>Você não deveria estar aqui! 😅</p>
+            </div>
+        </div>
+
+        <div id="window-trash" class="window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control close" onclick="closeWindow('trash')"></span>
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                </div>
+                <div class="window-title">Trash</div>
+            </div>
+            <div class="window-content">
+                <p>Lixeira vazia.</p>
+            </div>
+        </div>
+
+    </div>
+
     <footer class="dock-wrapper">
         <div class="dock">
-            <div class="app" title="Finder"><img src="assets/finder.png" alt="Finder"></div>
-            <div class="app" title="Mail"><img src="assets/mail.png" alt="Mail"></div>
-            <div class="app" title="Photos"><img src="assets/photos.png" alt="Photos"></div>
-            <div class="app" title="Safari"><img src="assets/safari.png" alt="Safari"></div>
-            <div class="app" title="Calendar"><img src="assets/calendar.png" alt="Calendar"></div>
-            <div class="app" title="Notes"><img src="assets/notes.png" alt="Notes"></div>
-            <div class="app" title="Calculator"><img src="assets/calculator.png" alt="Calculator"></div>
-            <div class="app" title="Spotify"><img src="assets/spotify.png" alt="Spotify"></div>
-            <div class="app" title="HTML5"><img src="assets/html.png" alt="HTML"></div>
-            <div class="app" title="CSS3"><img src="assets/css.png" alt="CSS"></div>
-            <div class="app" title="JavaScript"><img src="assets/js.png" alt="JS"></div>
-            <div class="app" title="Python"><img src="assets/python.png" alt="Python"></div>
+            <div class="app" title="Finder"><img src="assets/img/finder.png" alt="Finder"></div>
+            <div class="app" title="Mail"><img src="assets/img/Mail.png" alt="Mail"></div>
+            <div class="app" title="Photos"><img src="assets/img/photos.png" alt="Photos"></div>
+            <div class="app" title="Safari"><img src="assets/img/Safari.png" alt="Safari"></div>
+            <div class="app" title="Calendar"><img src="assets/img/Calendar.png" alt="Calendar"></div>
+            <div class="app" title="Notes"><img src="assets/img/Notes.png" alt="Notes"></div>
+            <div class="app" title="Calculator"><img src="assets/img/Calculator.png" alt="Calculator"></div>
             <div class="divider"></div>
-            <div class="app" title="GitHub"><img src="assets/github.png" alt="GitHub"></div>
-            <div class="app" title="LinkedIn"><img src="assets/linkedin.png" alt="LinkedIn"></div>
+            <div class="app" title="GitHub"><img src="assets/img/github.png" alt="GitHub"></div>
+            <div class="app" title="LinkedIn"><img src="assets/img/linkedin.png" alt="LinkedIn"></div>
         </div>
     </footer>
 
