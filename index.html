@@ -1,218 +1,120 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Jhonny Carlos | Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jhonny Carlos | Portfolio</title>
 
-        <header class="menu-bar">
-            <div class="menu-left">
-                <span class="apple-logo"></span>
-                <span class="menu-item bold">Portfolio</span>
-                <span class="menu-item">File</span>
-                <span class="menu-item">Edit</span>
-                <span class="menu-item">View</span>
-                <span class="menu-item">Go</span>
-                <span class="menu-item">Window</span>
-                <span class="menu-item">Help</span>
-            </div>
-            <div class="menu-right">
-                <span class="menu-item" id="clock">Mon Apr 13 18:00</span>
-            </div>
-        </header>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/menu-bar.css">
+<link rel="stylesheet" href="css/desktop.css">
+<link rel="stylesheet" href="css/dock.css">
+<link rel="stylesheet" href="css/windows.css">
+<link rel="stylesheet" href="css/apps/calculator.css">
 
-        <main class="desktop">
-            <div class="desktop-icons">
-                <div class="icon-group" ondblclick="openWindow('portfolio')">
-                    <div class="folder-icon"></div>
-                    <span class="icon-label">Portfolio</span>
-                </div>
+</head>
+<body>
 
-                <div class="icon-group" ondblclick="openWindow('readme')">
-                    <div class="folder-icon"></div>
-                    <span class="icon-label">Read Me</span>
-                </div>
-
-                <div class="icon-group" ondblclick="openWindow('projects')">
-                    <div class="folder-icon"></div>
-                    <span class="icon-label">Projects</span>
-                </div>
-
-                <div class="icon-group" ondblclick="openWindow('photos')">
-                    <div class="folder-icon"></div>
-                    <span class="icon-label">Photos</span>
-                </div>
-
-                <div class="icon-group" ondblclick="openWindow('secret')">
-                    <div class="folder-icon"></div>
-                    <span class="icon-label">Do not Open</span>
-                </div>
-            </div>
-
-            <div class="trash-container" ondblclick="openWindow('trash')">
-                <div class="trash-icon"></div>
-                <span class="icon-label">Trash</span>
-            </div>
-        </main>
-
-        <div id="windows-layer">
-            
-            <div id="window-portfolio" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('portfolio')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Portfolio</div>
-                </div>
-                <div class="window-content">
-                    <h2>Jhonny Carlos</h2>
-                    <p>Estudante de Análise e Desenvolvimento de Sistemas.</p>
-                </div>
-            </div>
-
-            <div id="window-readme" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('readme')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Read Me</div>
-                </div>
-                <div class="window-content">
-                    <p>Este site é um simulador de macOS feito para apresentar meus projetos.</p>
-                </div>
-            </div>
-
-            <div id="window-projects" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('projects')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Projects</div>
-                </div>
-                <div class="window-content">
-                    <p>Aqui você verá meus projetos de HTML, CSS, JS e Python.</p>
-                </div>
-            </div>
-
-            <div id="window-photos" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('photos')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Photos</div>
-                </div>
-                <div class="window-content">
-                    <p>Galeria de imagens em breve.</p>
-                </div>
-            </div>
-
-            <div id="window-secret" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('secret')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Do not Open</div>
-                </div>
-                <div class="window-content">
-                    <p>Você não deveria estar aqui! 😅</p>
-                </div>
-            </div>
-
-            <div id="window-trash" class="window">
-                <div class="window-header">
-                    <div class="window-controls">
-                        <span class="control close" onclick="closeWindow('trash')"></span>
-                        <span class="control minimize"></span>
-                        <span class="control maximize"></span>
-                    </div>
-                    <div class="window-title">Trash</div>
-                </div>
-                <div class="window-content">
-                    <p>Lixeira vazia.</p>
-                </div>
-            </div>
-
-    <div id="window-calculator" class="window calculator-window">
-        <div class="window-header">
-            <div class="window-controls">
-                <span class="control close" onclick="closeWindow('calculator')"></span>
-                <span class="control minimize"></span>
-                <span class="control maximize"></span>
-            </div>
-            <div class="window-title">Calculator</div>
-        </div>
-        <div class="window-content calc-body">
-            <div class="calc-display">
-                <span id="calc-display">0</span>
-            </div>
-
-            <div class="calc-buttons">
-                <button class="calc-btn spec" onclick="clearDisplay()">AC</button>
-                <button class="calc-btn spec" onclick="toggleSign()">+/-</button>
-                <button class="calc-btn spec" onclick="percent()">%</button>
-                <button class="calc-btn op" onclick="appendOp('/')">&divide;</button>
-            
-                <button class="calc-btn" onclick="appendNum('7')">7</button>
-                <button class="calc-btn" onclick="appendNum('8')">8</button>
-                <button class="calc-btn" onclick="appendNum('9')">9</button>
-                <button class="calc-btn op" onclick="appendOp('*')">&times;</button>
-                
-                <button class="calc-btn" onclick="appendNum('4')">4</button>
-                <button class="calc-btn" onclick="appendNum('5')">5</button>
-                <button class="calc-btn" onclick="appendNum('6')">6</button>
-                <button class="calc-btn op" onclick="appendOp('-')">&minus;</button>
-                
-                <button class="calc-btn" onclick="appendNum('1')">1</button>
-                <button class="calc-btn" onclick="appendNum('2')">2</button>
-                <button class="calc-btn" onclick="appendNum('3')">3</button>
-                <button class="calc-btn op" onclick="appendOp('+')">+</button>
-                
-                <button class="calc-btn zero" onclick="appendNum('0')">0</button>
-                <button class="calc-btn" onclick="appendNum('.')">.</button>
-                <button class="calc-btn op" onclick="calculate()">=</button>
-            </div>
-        </div>
+<header class="menu-bar">
+    <div class="menu-left">
+        <span class="apple-logo"></span>
+        <span class="menu-item-bold">Portfolio</span>
+        <span class="menu-item">File</span>
+        <span class="menu-item">Edit</span>
+        <span class="menu-item">View</span>
+        <span class="menu-item">Window</span>
+        <span class="menu-item">Help</span>
     </div>
 
-        <footer class="dock-wrapper">
-            <div class="dock">
-                <div class="app" title="Finder"><img src="assets/img/finder.png" alt="Finder"></div>
-                <div class="app" title="Mail"><img src="assets/img/Mail.png" alt="Mail"></div>
-                <div class="app" title="Photos"><img src="assets/img/photos.png" alt="Photos"></div>
-                <div class="app" title="Safari"><img src="assets/img/Safari.png" alt="Safari"></div>
-                <div class="app" title="Calendar"><img src="assets/img/Calendar.png" alt="Calendar"></div>
-                <div class="app" title="Notes"><img src="assets/img/Notes.png" alt="Notes"></div>
-                <div class="app" title="Calculator" onclick="openWindow('calculator')">
-                    <img src="assets/img/Calculator.png" alt="Calculator">
-                </div>
-                <div class="divider"></div>
-                <a href="https://github.com/OJhonnys" target="_blank">
-                    <div class="app" title="GitHub">
-                        <img src="assets/img/github.png" alt="GitHub">
-                    </div>
-                </a>
+    <div class="menu-right">
+        <span id="clock"></span>
+    </div>
+</header>
 
-                <a href="https://www.linkedin.com/in/jhonnydasilva/" target="_blank">
-                    <div class="app" title="LinkedIn">
-                        <img src="assets/img/linkedin.png" alt="LinkedIn">
-                    </div>
-                </a>
-            </div>
-        </footer>
+<main class="desktop">
 
-        <script src="script.js"></script>
-    </body>
-    </html>
+    <div class="desktop-icons">
+
+        <div class="icon-group" ondblclick="openApp('portfolio')">
+            <div class="folder-icon"></div>
+            <span class="icon-label">Portfolio</span>
+        </div>
+
+        <div class="icon-group" ondblclick="openApp('readme')">
+            <div class="folder-icon"></div>
+            <span class="icon-label">Read Me</span>
+        </div>
+
+        <div class="icon-group" ondblclick="openApp('projects')">
+            <div class="folder-icon"></div>
+            <span class="icon-label">Projects</span>
+        </div>
+
+        <div class="icon-group" ondblclick="openApp('photos')">
+            <div class="folder-icon"></div>
+            <span class="icon-label">Photos</span>
+        </div>
+
+        <div class="icon-group" ondblclick="openApp('secret')">
+            <div class="folder-icon"></div>
+            <span class="icon-label">Do Not Open</span>
+        </div>
+
+    </div>
+
+    <div class="trash-container" ondblclick="openApp('trash')">
+        <div class="trash-icon"></div>
+        <span class="icon-label">Trash</span>
+    </div>
+
+    <div id="windows-layer"></div>
+
+</main>
+
+<footer class="dock-wrapper">
+
+  <div class="dock">
+
+    <div class="app" onclick="openApp('finder')">
+      <img src="assets/img/finder.png">
+    </div>
+
+    <div class="app" onclick="openApp('mail')">
+      <img src="assets/img/mail.png">
+    </div>
+
+    <div class="app" onclick="openApp('notes')">
+      <img src="assets/img/notes.png">
+    </div>
+
+    <div class="app" onclick="openApp('calculator')">
+      <img src="assets/img/calculator.png">
+    </div>
+
+    <div class="divider"></div>
+
+    <a href="https://github.com/OJhonnys" target="_blank">
+      <div class="app">
+        <img src="assets/img/github.png">
+      </div>
+    </a>
+
+    <a href="https://www.linkedin.com/in/jhonnydasilva/" target="_blank">
+      <div class="app">
+        <img src="assets/img/linkedin.png">
+      </div>
+    </a>
+
+  </div>
+
+</footer>
+
+<script src="js/clock.js"></script>
+<script src="js/dock.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/drag.js"></script>
+<script src="js/apps/calculator.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

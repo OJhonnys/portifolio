@@ -1,0 +1,87 @@
+/* Calculator Window Overrides */
+#window-calculator {
+    width: 232px !important; /* Tamanho exato do print */
+    height: auto !important;
+    background: rgba(30, 30, 30, 0.95) !important; /* Dark Mode fundo */
+    border-radius: 18px !important;
+    border: 0.5px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Calculator specific window body */
+.calc-body {
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Calculator Header (The part acima da display) */
+#window-calculator .window-header {
+    background: transparent !important; /* Sem fundo cinza no header */
+    border-bottom: none !important;
+    padding: 12px 14px 0 !important;
+}
+
+/* Display (aligned right) */
+.calc-display {
+    height: 65px;
+    color: #ffffff;
+    font-size: 45px;
+    text-align: right;
+    padding: 5px 15px 10px;
+    font-weight: 200; /* Mais fino como no Mac */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI";
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/* Buttons Grid */
+.calc-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 46px;
+    gap: 8px;
+    padding: 10px;
+    justify-items: stretch;
+    align-items: stretch;
+}
+
+/* Base style for all buttons */
+.calc-btn {
+    border: none;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    font-size: 19px;
+    background: #333; /* Cinza escuro para os nÃºmeros (Dark Mode) */
+    color: white;
+    outline: none;
+    cursor: default;
+    border-radius: 50%; /* Cantos arredondados sutis nos botÃµes */
+    }
+
+/* Numbers hover/active state */
+.calc-btn:active { background: #555; }
+
+/* Special Buttons (AC, +/-) style - Light Gray/Silver */
+.calc-btn.spec {
+    background: #464745;
+    color: black;
+    font-weight: 500;
+}
+.calc-btn.spec:active { background: #5b5b5b; }
+
+/* Operation Buttons (+, -, x) style - Vibrant Orange */
+.calc-btn.op {
+    background: #ff9f0a;
+    font-size: 26px; /* Maior para sÃ­mbolos */
+    color: white;
+}
+.calc-btn.op:active { background: #ffca7a; color: black; }
+
+/* Large Zero Button spanning two columns */
+.zero {
+  grid-column: span 2;
+  border-radius: 999px;
+  text-align: left;
+  padding-left: 20px;
+}

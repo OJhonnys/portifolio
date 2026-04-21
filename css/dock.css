@@ -1,0 +1,43 @@
+.dock-wrapper {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.dock {
+  height: var(--dock-height);
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+
+  padding: 10px 20px;
+
+  border-radius: 22px;
+
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+}
+
+.app {
+  width: 56px;
+  height: 56px;
+
+  transition: .03s ease;
+  transform-origin: bottom center;
+}
+
+.app img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Divider between apps and links */
+.divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.3);
+  align-self: center;
+  margin: 0 5px;
+}

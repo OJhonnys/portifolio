@@ -1,0 +1,38 @@
+<div id="window-calculator" class="window">
+    <div class="window-header">
+        <div class="window-controls">
+            <span class="control close" onclick="closeWindow('calculator')"></span>
+            <span class="control minimize"></span>
+            <span class="control maximize"></span>
+        </div>
+        <div class="window-title">Calculator</div>
+    </div>
+    <div class="window-content calc-body">
+        <div class="calc-display" id="calc-display">0</div>
+        <div class="calc-buttons">
+            <button class="calc-btn spec" onclick="clearDisplay()">AC</button>
+            <button class="calc-btn spec" onclick="toggleSign()">+/-</button>
+            <button class="calc-btn spec" onclick="percent()">%</button>
+            <button class="calc-btn op" onclick="appendOp('/')">÷</button>
+
+            <button class="calc-btn" onclick="appendNum('7')">7</button>
+            <button class="calc-btn" onclick="appendNum('8')">8</button>
+            <button class="calc-btn" onclick="appendNum('9')">9</button>
+            <button class="calc-btn op" onclick="appendOp('*')">×</button>
+
+            <button class="calc-btn" onclick="appendNum('4')">4</button>
+            <button class="calc-btn" onclick="appendNum('5')">5</button>
+            <button class="calc-btn" onclick="appendNum('6')">6</button>
+            <button class="calc-btn op" onclick="appendOp('-')">−</button>
+
+            <button class="calc-btn" onclick="appendNum('1')">1</button>
+            <button class="calc-btn" onclick="appendNum('2')">2</button>
+            <button class="calc-btn" onclick="appendNum('3')">3</button>
+            <button class="calc-btn op" onclick="appendOp('+')">+</button>
+
+            <button class="calc-btn zero" onclick="appendNum('0')">0</button>
+            <button class="calc-btn" onclick="appendNum('.')">.</button>
+            <button class="calc-btn op" onclick="calculate()">=</button>
+        </div>
+    </div>
+</div>

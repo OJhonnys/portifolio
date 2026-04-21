@@ -1,0 +1,29 @@
+.menu-bar {
+  height: var(--menu-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 14px;
+  color: white;
+  font-size: 13px;
+
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.menu-left,
+.menu-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-item-bold {
+  font-weight: 800;
+}
+
+.apple-logo {
+  font-size: 18px;
+}

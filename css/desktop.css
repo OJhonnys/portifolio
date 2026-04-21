@@ -1,0 +1,50 @@
+.desktop {
+    position: relative;
+    height: calc(100vh - 28px);
+}
+
+.desktop-icons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.icon-group {
+    width: 80px;
+    margin-bottom: 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.folder-icon {
+    width: 60px;
+    height: 48px;
+    background: url("../assets/img/macos-folder.png") center/contain no-repeat;
+}
+
+.icon-label {
+    margin-top: 6px;
+    color: white;
+    font-size: 12px;
+    text-shadow: 0 1px 3px rgba(0,0,0,.8);
+}
+
+.trash-container {
+    position: absolute;
+    bottom: 110px;
+    right: 20px;
+
+    width: 80px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trash-icon {
+    width: 52px;
+    height: 56px;
+    background: url("../assets/img/trash-empty.png") center/contain no-repeat;
+}
